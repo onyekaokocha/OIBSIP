@@ -1,1 +1,19 @@
+# UFW Firewall Configuration Script
 
+# Install UFW install
+sudo apt install ufw
+
+# Enable ufw
+sudo ufw enable
+
+# Allow SSH connections
+ufw allow 22/tcp
+
+# Allow HTTP traffic on port 80
+ufw allow 80/tcp
+
+# Allow 3360 traffic on port 3360
+ufw allow 3360/tcp
+
+# Deny mysql traffic on port 3306
+ufw allow 3306/tcp
